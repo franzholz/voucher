@@ -14,7 +14,7 @@ TYPO3 Extension ``voucher``
    :target: https://gnu.org
    :alt: License
 
-Backend extension to manage voucher codes for frontend users (``fe_users``). It integrates with shop and registration workflows such as `tt_products <https://ttproducts.de>`__ and ``agency``.
+Extension to manage voucher codes for frontend users (``fe_users``) via the TYPO3 List module. It integrates with shop and registration workflows such as `tt_products <https://ttproducts.de>`__ and ``agency``.
 
 *This extension was originally brought to you by pimp-my-pad.de.*
 
@@ -27,7 +27,7 @@ Backend extension to manage voucher codes for frontend users (``fe_users``). It 
 Features
 ========
 
-* **Backend Module:** Manage, create, and edit voucher codes directly in the TYPO3 backend.
+* **Voucher Code Management:** Create, edit, and manage voucher records (``tx_voucher_codes``) directly in the TYPO3 backend List module.
 * **Frontend User Assignment:** Link voucher codes to specific frontend users (``fe_users``) and user groups.
 * **Shop & Registration Integration:** Works together with ``tt_products`` and ``agency``.
 
@@ -77,10 +77,10 @@ If you want to use the ``voucher`` extension together with ``tt_products``, add 
 Support & Contributing
 ======================
 
-* **Issues & Bug Reports:** Please report issues in the official `GitHub Issue Tracker <https://github.com/franzholz/voucher/issues>`__ (e.g., Issue `#1 <https://github.com>`__ regarding the backend module can now be closed with v1.0.0).
+* **Issues & Bug Reports:** Please report issues in the official `GitHub Issue Tracker <https://github.com/franzholz/voucher/issues>`__ (e.g., Issue `#1 <https://github.com/franzholz/voucher/issues/1>`__ regarding the backend module can now be closed with v1.0.0).
 * **Pull Requests:** Contributions are welcome. Please fork the repository and submit a pull request.
 
 License
 =======
 
-This project is licensed under the `GNU General Public License v2.0 or later (GPL-2.0-or-later) <https://gnu.org>`__.
+This project is licensed under the `GNU General Public License v2.0 or later (GPL-2.0-or-later) <https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html>`__.
