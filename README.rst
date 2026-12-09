@@ -2,15 +2,15 @@
 TYPO3 Extension ``voucher``
 ====================================
 
-.. image:: https://shields.io
+.. image:: https://img.shields.io/badge/TYPO3-13.4%20%7C%2014-orange.svg
    :target: https://typo3.org
    :alt: TYPO3 Compatibility
 
-.. image:: https://shields.io
+.. image:: https://img.shields.io/badge/Version-1.0.0-brightgreen.svg
    :target: https://github.com/franzholz/voucher
    :alt: Version 1.0.0
 
-.. image:: https://shields.io
+.. image:: https://img.shields.io/badge/License-GPL--2.0--or--later-blue.svg
    :target: https://gnu.org
    :alt: License
 
