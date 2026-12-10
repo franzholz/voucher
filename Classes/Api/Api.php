@@ -30,7 +30,6 @@ namespace JambageCom\Voucher\Api;
  ***************************************************************/
 
 use Psr\Http\Message\ServerRequestInterface;
-use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
 use TYPO3\CMS\Core\Context\Context;
 use TYPO3\CMS\Core\Database\Connection;
 use TYPO3\CMS\Core\Database\ConnectionPool;
@@ -43,6 +42,8 @@ use TYPO3\CMS\Frontend\Page\PageInformation;
 
 use JambageCom\Div2007\Utility\FrontendUtility;
 use JambageCom\Div2007\Utility\HtmlUtility;
+
+use JambageCom\Voucher\Configuration\VoucherConfiguration;
 
 /**
  * Part of the voucher (Vouchercode Manager) extension.
@@ -474,8 +475,9 @@ class Api
 
         if ($whereClause === '') {
             $userGroupIds = GeneralUtility::intExplode(',', (string)($feUserRow['usergroup'] ?? ''), true);
+
             if ($userGroupIds === []) {
-                $userGroupIds =;
+                $userGroupIds = [0];
             }
             $queryBuilder->where(
                 $queryBuilder->expr()->in(
@@ -655,11 +657,9 @@ class Api
 
     private static function getConfiguredCodeSize(): int
     {
-        $config = GeneralUtility::makeInstance(ExtensionConfiguration::class)->get('voucher');
-        return is_array($config) && isset($config['codeSize']) && (int)$config['codeSize'] > 0
-            ? (int)$config['codeSize']
-            : 32;
+        return GeneralUtility::makeInstance(VoucherConfiguration::class)->getCodeSize();
     }
+
 
     private static function getRequest(): ?ServerRequestInterface
     {

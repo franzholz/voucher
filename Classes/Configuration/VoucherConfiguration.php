@@ -5,13 +5,15 @@ declare(strict_types=1);
 namespace JambageCom\Voucher\Configuration;
 
 use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
+use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 final readonly class VoucherConfiguration
 {
     private int $codeSize;
 
-    public function __construct(ExtensionConfiguration $extensionConfiguration)
+    public function __construct(?ExtensionConfiguration $extensionConfiguration = null)
     {
+        $extensionConfiguration ??= GeneralUtility::makeInstance(ExtensionConfiguration::class);
         $config = $extensionConfiguration->get('voucher');
         $config = is_array($config) ? $config : [];
 

@@ -1,7 +1,7 @@
 {
   "name": "jambagecom/voucher",
   "type": "typo3-cms-extension",
-  "description": "Backend extension to manage voucher codes for FE users. This works together with tt_products and agency.",
+  "description": "Manage voucher codes for frontend users (fe_users) via the TYPO3 List module. Works together with tt_products and agency.",
   "keywords": [
     "TYPO3",
     "extension",
