@@ -152,7 +152,7 @@ class VoucherModel implements SingletonInterface
         }
 
         if ($feUserArray === []) {
-            $feUserArray =;
+            $feUserArray = [0];
         }
 
         $this->feUserArray = $feUserArray;

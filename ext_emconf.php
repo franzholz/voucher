@@ -6,8 +6,8 @@
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Vouchercode Manager',
-    'description' => 'Backend extension to manage voucher codes for FE users. This works together with tt_products and agency.',
-    'category' => 'module',
+    'description' => 'Manage voucher codes for frontend users (fe_users) via the TYPO3 List module. Works together with tt_products and agency.',
+    'category' => 'be',
     'author' => 'Franz Holzinger',
     'author_email' => 'franz@ttproducts.de',
     'state' => 'stable',
@@ -23,7 +23,8 @@ $EM_CONF[$_EXTKEY] = [
         'conflicts' => [
         ],
         'suggests' => [
+            'agency' => '1.0.3-1.99.99',
+            'tt_products' => '2.16.0-3.99.99',
         ],
     ],
 ];
-
