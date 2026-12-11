@@ -2,9 +2,10 @@
 
 declare(strict_types=1);
 
-use JambageCom\Voucher\Hooks\Agency\Agency;
 use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
+
+use JambageCom\Voucher\Hooks\Agency\Agency;
 
 defined('TYPO3') || die('Access denied.');
 
